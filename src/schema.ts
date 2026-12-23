@@ -4,7 +4,13 @@ export const PERIOD_OPTIONS = [
   "May-Jun2026",
   "Jul-Aug2026",
   "Sep-Oct2026",
-  "Nov-Dec2026"
+  "Nov-Dec2026",
+  "Jan-Feb2027",
+  "Mar-Apr2027",
+  "May-Jun2027",
+  "Jul-Aug2027",
+  "Sep-Oct2027",
+  "Nov-Dec2027"
 ] as const;
 export type PeriodOption = (typeof PERIOD_OPTIONS)[number];
 
