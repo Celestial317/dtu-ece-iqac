@@ -15,7 +15,13 @@ const GOOGLE_SCRIPT_URLS: Record<PeriodOption, string> = {
   "May-Jun2026": "https://script.google.com/macros/s/AKfycbwRd6GuO2JFwcd5IC1_tRwzoJLojcueHCoY-f4HUYPy_w7kD7P3EYV58ivpvVaKh2SyTw/exec",
   "Jul-Aug2026": "https://script.google.com/macros/s/AKfycbzZbn79F6HLyOHHY9gzNIxXdGlvWUC3AW9c-vV9wjb6oaxGsnRuw4wmgmW7mVPNa3PH/exec",
   "Sep-Oct2026": "https://script.google.com/macros/s/AKfycbzZvDv0GB_FA95CMXYgwQ3he0_5AZT2xIRLnqpmMgFJpmiSldtVCs6sL9yCmY7k0vZx_g/exec",
-  "Nov-Dec2026": "https://script.google.com/macros/s/AKfycbwj1KKadqurvOmETGxNr06z9vv5HVHehiMaN3v83WNNj8JxeuXpil_ErBc3pbUwrBam/exec"
+  "Nov-Dec2026": "https://script.google.com/macros/s/AKfycbwj1KKadqurvOmETGxNr06z9vv5HVHehiMaN3v83WNNj8JxeuXpil_ErBc3pbUwrBam/exec",
+  "Jan-Feb2027": "https://script.google.com/macros/s/AKfycbzlqvPvu-c-6xnGMyR3HAXWNK5cBF4XV6Anpt2Ht0vb-cdsraGuohSfqOmKFALKfRyo/exec",
+  "Mar-Apr2027": "https://script.google.com/macros/s/AKfycbx55m4Mn9r4516uJ9afe5bJqdKa4n3GPASEp1x_zxPF2oH7ASTHBijXVOTGLoLPrBqh/exec",
+  "May-Jun2027": "https://script.google.com/macros/s/AKfycbz8edTDbe6TZomJ7L3uCiv3ikiZx1hHyocnSvf51tPy-LUISOnEhTJV2RkJu3MISToqXQ/exec",
+  "Jul-Aug2027": "https://script.google.com/macros/s/AKfycbzp8kqFVmWduwClCFQ7urOGj4vz5MReVX4jd1qS4Wmh1glcRJCRefJoO3omw_nDRS9B/exec",
+  "Sep-Oct2027": "https://script.google.com/macros/s/AKfycbxdx2bbTPdsADhq4hbN4uyXNOiQ-ODA7TZLYbhxNERgl7OUPb7thW0OJD2VU8R3PFLB/exec",
+  "Nov-Dec2027": "https://script.google.com/macros/s/AKfycbwNNHq0s7jyZZ5OCCjgAoCwnp2CWrp6sMtZwKq9a60YdbIUP0ZXd4nyLaXedtCPT4HCFw/exec"
 };
 
 type SheetResponse = {
